@@ -1,0 +1,32 @@
+1. Multidimensional array adalah array yang memiliki lebih dari satu dimensi, sehingga dapat dianggap sebagai array di dalam array. Bentuk yang paling umum digunakan adalah array dua dimensi, yang mirip dengan tabel yang terdiri dari baris dan kolom. Dengan multidimensional array, kita bisa menyimpan data dalam struktur yang lebih kompleks, misalnya data angka dalam bentuk matriks atau data nilai siswa dalam tabel.
+
+2. Beberapa method penting pada String di Java adalah:
+
+length() mengetahui panjang string.
+
+charAt() mengambil karakter tertentu.
+
+substring() mengambil bagian string.
+
+toUpperCase() mengubah huruf menjadi kapital.
+
+toLowerCase() mengubah huruf menjadi kecil.
+
+trim() menghapus spasi di awal dan akhir.
+
+equals() membandingkan isi string.
+
+equalsIgnoreCase() membandingkan tanpa memperhatikan huruf besar/kecil.
+
+contains() mengecek apakah string mengandung teks tertentu.
+
+startsWith() mengecek apakah string diawali teks tertentu.
+
+endsWith() mengecek apakah string diakhiri teks tertentu.
+
+replace() mengganti karakter tertentu.
+
+split() memecah string menjadi array.
+
+3. Keuntungan Immutability dalam Java
+String bersifat immutable sehingga lebih aman karena data tidak bisa diubah sembarangan, dan lebih efisien karena string yang sama dapat digunakan kembali melalui String Pool sehingga menghemat memori.
